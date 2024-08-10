@@ -128,5 +128,23 @@ python specs.py
 
 You should see the output printed on the terminal with the results of the test!
 
+```
+============================= Test session =============================
+Maple - 0.0.7
+collected 1 specs
+
+INFO: -------------------------------------------------------
+INFO: Running test: Checks that the door height its at least 2.0 m
+INFO: Getting type IFCDOOR
+INFO: Getting object from speckle
+INFO: Got 14 IFCDOOR
+INFO: Selecting OverallHeight
+INFO: Asserting - should: be.greater 2.0
+============================= Test results =============================
+
+| Checks that the door height its at least 2.0 m               | Passed |
+
+```
+
 Congratulations! You wrote and run your first maple test specification. Next, more advanced
 features of maple.
