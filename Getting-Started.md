@@ -75,12 +75,12 @@ This function checks if the Height of the doors in the models is greater than th
 
 On plan english, this specification translates roughly to:
 
-    Get all the doors. Each door's OverallHeight parameter should be greater than 2.0
+> _Get all the doors. Each door's OverallHeight parameter should be greater than 2.0_
 
 First, we defined a specification by using `mp.it('Explain here what you're testing'). This is useful
 when we print the results and to make clear what is the scope of this spec.
 
-    What are `get`, `its` and `should`?
+> What are **get**, **its** and **should**?
 
 `get()` is used to collect the elements of the model by specifying a filter. On this case, we want all the
 elements where their `type` property is equal to `IFCDOOR`.
