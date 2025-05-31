@@ -1,6 +1,6 @@
 # How to export results
 
-Maple-spec can export the results using `mp.generate_report()` method. To generate the reports, call the method after `mp.run()` and run your file locally:
+Maple library can export the results using `mp.generate_report()` method. To generate the reports, call the method after `mp.run()` and run your file locally:
 
 ### Example
 ```py
@@ -14,7 +14,7 @@ def main():
 
 ### Parameters
 
-The parameter `output_path` expects a pathlike string. For exampe passing `"."` will export in the current directory.
+The parameter `output_path` expects a path like string. For example passing `"."` will export in the current directory.
 
 Note that the method will not create a directory, so passing a path to a directory that doesn't exist will raise an error.
 
