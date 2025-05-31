@@ -2,13 +2,13 @@
 
 1. [What you will learn](#what-you-will-learn)
 2. [Create a new project](#create-a-new-project)
-3. [Installing Maple library](#installing-maple-library)
+3. [Installing maple library](#installing-maple-library)
 4. [Writing your first test case](#writing-your-first-test-case)
 5. [Executing the test](#executing-the-test)
 
 # What you will learn
 
-- How to start a new testing project with Maple.
+- How to start a new testing project with maple.
 - How to configure the environment to test your private or public speckle projects.
 - How to run write specification functions (specs) to check your model.
 - How to use the general maple commands `(get, where, its, should)`.
