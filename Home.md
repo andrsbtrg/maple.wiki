@@ -12,7 +12,7 @@ Table of Contents
 
 Maple was born in the Speckle Hackathon [Into the speckleverse](https://speckle.systems/blog/beyondthespeckleverse-hackathon-wrap-up/) in 2024.It is the AEC test framework to enable quality check in Speckle platform, which can validate quantities or parameters inside of 3D models.
 
-Maple consists of different tools that can be used according to each project`s need. First, a python library to write specifications, that allows to them as local tests. Second, a speckle automate function to run the specifications on the project pipeline in speckle. And third, maple-cloud, a platform where users can write or debug their specs as well as manage their existing specification and see the results from all their projects.
+Maple consists of different tools that can be used according to each project`s need. First, a python library to write specifications, that allows to them as local tests. Second, a speckle automate function to run the specifications on the project pipeline in speckle. And third, maple as a testing platform where users can write or debug their specs as well as manage their existing specification and see the results from all their projects.
 
 # What is Maple for?
 
@@ -30,4 +30,4 @@ You can test the quantities and parameters of your Speckle objects. There are ex
 
 # What is now cooking in maple?
 
-We are actively developing Maple-Cloud, where users can write, debug, and automate tests. We are also exploring ways to enable no-code testing, so anyone can write tests. Additionally, we aim to allow advanced users to create their own Maple commands (functions) to write and share custom test assertions.
+We are actively developing maple testing platform, where users can write, debug, and automate tests. We are also exploring ways to enable no-code testing, so anyone can write tests. Additionally, we aim to allow advanced users to create their own Maple commands (functions) to write and share custom test assertions.
